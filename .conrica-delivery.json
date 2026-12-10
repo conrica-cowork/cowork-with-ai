@@ -1,0 +1,14 @@
+{
+  "distributions": {
+    "cowork-with-ai": {
+      "composition_digest": "sha256:af5a393ff02e00f1bc0dcdc31af9c9bfb34ce0f9841c629e8e494292aba19178",
+      "reference_id": "CebsRSjWja1bJDpLUqeVC1",
+      "sealed_commit": "5dd0c6f783964a6d581196e5bb7f000911adba4e",
+      "source_commit": "5dd0c6f783964a6d581196e5bb7f000911adba4e",
+      "version": "0.1.0"
+    }
+  },
+  "marketplace": "cowork-with-ai",
+  "repo": "conrica-cowork/cowork-with-ai",
+  "schema": 2
+}

@@ -1,0 +1,10 @@
+kind: interface_manifest
+name: cow-oskar-organiser
+owner: Thomas Haas <chat@conrica.com>
+produces:
+- id: ca162241-2e25-4cc4-8a6e-bb1386b55500
+  name: ct_codex-audit-report
+  ref: assets/contracts/ct_codex-audit-report.md
+- id: a77d3792-4b51-418f-b343-5228e7728ea4
+  name: ct_filing-placement
+  ref: assets/contracts/ct_filing-placement.md

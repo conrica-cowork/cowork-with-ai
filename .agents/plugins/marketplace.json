@@ -1,0 +1,22 @@
+{
+  "name": "cowork-with-ai",
+  "interface": {
+    "displayName": "cowork-with-ai"
+  },
+  "plugins": [
+    {
+      "name": "cow-filing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cow-filing"
+      },
+      "version": "1.8.0",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "description": "Oskar Organiser (Oskar Ordner), the filing agent. Design a codex (a knowledge base) and file entries into it. Lay a codex out (classification lens, locator, breadth/depth) and emit a filing definition, or assess an existing codex and place a new entry by the convention in force. Includes serverless mode: files natively via Microsoft 365/Graph when the Conrica MCP connector is absent, an equal peer to the MCP path, not a fallback. Org-agnostic. One installable unit.",
+      "category": "Productivity"
+    }
+  ]
+}

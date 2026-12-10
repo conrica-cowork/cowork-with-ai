@@ -1,0 +1,25 @@
+{
+  "name": "cow-filing",
+  "version": "1.8.0",
+  "description": "Oskar Organiser (Oskar Ordner), the filing agent. Design a codex (a knowledge base) and file entries into it. Lay a codex out (classification lens, locator, breadth/depth) and emit a filing definition, or assess an existing codex and place a new entry by the convention in force. Includes serverless mode: files natively via Microsoft 365/Graph when the Conrica MCP connector is absent, an equal peer to the MCP path, not a fallback. Org-agnostic. One installable unit.\n",
+  "author": {
+    "name": "GoBeyond Consulting AG"
+  },
+  "homepage": "https://gobeyond.co",
+  "license": "CC-BY-4.0 OR AGPL-3.0-or-later",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Conrica CoWork Filing",
+    "shortDescription": "Oskar Organiser (Oskar Ordner), the filing agent. Design a codex (a knowledge base) and file entries into it. Lay a code",
+    "longDescription": "Oskar Organiser (Oskar Ordner), the filing agent. Design a codex (a knowledge base) and file entries into it. Lay a codex out (classification lens, locator, breadth/depth) and emit a filing definition, or assess an existing codex and place a new entry by the convention in force. Includes serverless mode: files natively via Microsoft 365/Graph when the Conrica MCP connector is absent, an equal peer to the MCP path, not a fallback. Org-agnostic. One installable unit.\n",
+    "developerName": "GoBeyond Consulting AG",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "brandColor": "#2F6B1B"
+  }
+}

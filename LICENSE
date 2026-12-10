@@ -1,0 +1,10 @@
+Licence of the content in this repository
+
+Every plugin and skill here declares its licence as an SPDX expression in its manifest or SKILL.md frontmatter. The expressions in use are:
+
+    SPDX-License-Identifier: CC-BY-4.0 OR AGPL-3.0-or-later
+
+An `OR` expression lets you choose either licence. The full texts are in LICENSES/:
+
+    LICENSES/AGPL-3.0-or-later.txt
+    LICENSES/CC-BY-4.0.txt
