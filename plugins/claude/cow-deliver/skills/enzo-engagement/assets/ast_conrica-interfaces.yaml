@@ -1,0 +1,11 @@
+kind: interface_manifest
+name: cow-enzo-engagement
+owner: Thomas Haas <chat@conrica.com>
+consumes:
+- id: 3f043e92-dfb1-40d5-8095-e21cd32c0ba6
+  name: filing-fakten-skeleton
+  ref: assets/contracts/filing-fakten-skeleton.md
+produces:
+- id: 0f5d1c3a-7e6b-4a92-9c84-2b1d5e8f3a07
+  name: tasks
+  ref: assets/contracts/tasks.md

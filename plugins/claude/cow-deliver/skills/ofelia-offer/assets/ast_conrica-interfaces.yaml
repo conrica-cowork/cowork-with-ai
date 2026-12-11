@@ -1,0 +1,26 @@
+kind: interface_manifest
+name: cow-ofelia-offer
+owner: Thomas Haas <chat@conrica.com>
+consumes:
+- id: d15f80fc-80b7-4488-9c81-ee8f15aa16d7
+  name: ct_transcript-distillation
+  ref: assets/contracts/ct_transcript-distillation.md
+- id: 3f043e92-dfb1-40d5-8095-e21cd32c0ba6
+  name: filing-fakten-skeleton
+  ref: assets/contracts/filing-fakten-skeleton.md
+- id: 0f5d1c3a-7e6b-4a92-9c84-2b1d5e8f3a07
+  name: tasks
+  ref: assets/contracts/tasks.md
+produces:
+- id: 27a86e7a-7e9b-45dd-9059-4fae71ba96bf
+  name: ct_proposal-anfrage
+  ref: assets/contracts/ct_proposal-anfrage.md
+- id: 05f60b85-f91d-4cbd-bf7a-0ea447d1bc06
+  name: ct_proposal-konzept
+  ref: assets/contracts/ct_proposal-konzept.md
+- id: 92ee8b80-bf49-488a-9bd3-2ae07d476427
+  name: ct_proposal-vorgehen
+  ref: assets/contracts/ct_proposal-vorgehen.md
+- id: 1cb6a6f8-eff6-4b22-84c7-4882da199485
+  name: ct_proposal-kommerziell
+  ref: assets/contracts/ct_proposal-kommerziell.md

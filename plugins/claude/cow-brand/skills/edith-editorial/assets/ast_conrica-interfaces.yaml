@@ -1,0 +1,16 @@
+kind: interface_manifest
+name: cow-edith-editorial
+owner: Thomas Haas <chat@conrica.com>
+consumes:
+- id: b012959e-e775-4b9c-8c03-49ff0b96fa99
+  name: ct_profil
+  ref: assets/contracts/ct_profil.md
+- id: f194f3aa-e5a9-49f9-86d7-d361126cea4c
+  name: ct_persona
+  ref: assets/contracts/ct_persona.md
+- id: d0064bd8-1dac-4dd7-bb13-4aa3c02833e6
+  name: ct_brand-voice
+  ref: assets/contracts/ct_brand-voice.md
+- id: b7bf6784-517f-4def-b38d-19937ccb4326
+  name: ct_content-plan
+  ref: assets/contracts/ct_content-plan.md

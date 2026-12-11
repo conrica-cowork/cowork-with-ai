@@ -1,0 +1,10 @@
+kind: interface_manifest
+name: cow-nadia-naming
+owner: Thomas Haas <chat@conrica.com>
+consumes:
+- id: fbe9a620-8938-47f8-9105-6a1b224923f0
+  name: ct_positioning
+  ref: assets/contracts/ct_positioning.md
+- id: f194f3aa-e5a9-49f9-86d7-d361126cea4c
+  name: ct_persona
+  ref: assets/contracts/ct_persona.md

@@ -1,0 +1,14 @@
+kind: interface_manifest
+name: cow-alex-bmd
+owner: Thomas Haas <chat@conrica.com>
+consumes:
+- id: fbe9a620-8938-47f8-9105-6a1b224923f0
+  name: ct_positioning
+  ref: assets/contracts/ct_positioning.md
+- id: b012959e-e775-4b9c-8c03-49ff0b96fa99
+  name: ct_profil
+  ref: assets/contracts/ct_profil.md
+produces:
+- id: b65f2a7b-e311-4226-9125-f2f3307ec5c6
+  name: ct_business-model
+  ref: assets/contracts/ct_business-model.md

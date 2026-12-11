@@ -1,0 +1,10 @@
+{
+  "name": "cow-facilitation",
+  "version": "1.8.0",
+  "description": "Wolfgang Workshop and Kira Keynote, the facilitation agents, with their helpers Meret Meeting and Serena Series. Designs the occasions where a group does its work: workshops, retreats, seminars and trainings (with a learning-objective overlay), keynotes, meetings, and multi-occasion series. The discipline is concept and orchestration — the occasion, its flow, its materials — not delivering it on the day. One installable unit.\n",
+  "author": {
+    "name": "GoBeyond Consulting AG"
+  },
+  "homepage": "https://gobeyond.co",
+  "license": "CC-BY-4.0 OR AGPL-3.0-or-later"
+}

@@ -1,0 +1,7 @@
+kind: interface_manifest
+name: cow-viktor-voice
+owner: Thomas Haas <chat@conrica.com>
+consumes:
+- id: d0064bd8-1dac-4dd7-bb13-4aa3c02833e6
+  name: ct_brand-voice
+  ref: assets/contracts/ct_brand-voice.md

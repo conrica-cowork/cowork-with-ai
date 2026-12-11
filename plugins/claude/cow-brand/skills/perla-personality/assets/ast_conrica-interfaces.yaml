@@ -1,0 +1,7 @@
+kind: interface_manifest
+name: cow-perla-personality
+owner: Thomas Haas <chat@conrica.com>
+produces:
+- id: 8ecdb2f0-499b-41a8-ab90-11a9f9e08273
+  name: ct_personality-profile
+  ref: assets/contracts/ct_personality-profile.md

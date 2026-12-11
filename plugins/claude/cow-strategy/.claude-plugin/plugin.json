@@ -1,0 +1,10 @@
+{
+  "name": "cow-strategy",
+  "version": "1.8.0",
+  "description": "Vivian Vision and Stella Strategy, the strategy agents, with their helpers Alex BMD, Kerstin Strategility and Nadia Naming. Vision work for people who are stuck, strategy frameworks including the Strategy Pyramid, business-model design with the Business Model Canvas, the Value Proposition Canvas and Jobs-to-be-Done, agile strategy work with the Strategility flow, and naming for offers and segments. One installable unit.\n",
+  "author": {
+    "name": "GoBeyond Consulting AG"
+  },
+  "homepage": "https://gobeyond.co",
+  "license": "CC-BY-4.0 OR AGPL-3.0-or-later"
+}

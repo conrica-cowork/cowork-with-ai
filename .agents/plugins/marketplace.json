@@ -5,17 +5,73 @@
   },
   "plugins": [
     {
-      "name": "cow-filing",
+      "name": "cow-brand",
       "source": {
         "source": "local",
-        "path": "./plugins/codex/cow-filing"
+        "path": "./plugins/codex/cow-brand"
       },
       "version": "1.8.0",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"
       },
+      "description": "Bruno Branding, Maria Marketing, Edith Editorial and Viktor Voice, the brand and content agents, with their helpers Polly Positioning and Perla Personality. Positioning and personality profile; brand-voice definition and audit; editorial planning and single-text production; and the anti-AI filter as the final output-quality pass. Together they carry a brand from positioning through planning to finished, on-voice text. One installable unit.",
+      "category": "Productivity"
+    },
+    {
+      "name": "cow-deliver",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cow-deliver"
+      },
+      "version": "1.8.0",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "description": "Sara Sales, Ofelia Offer, Enzo Engagement and Tristan Transcript, the client-delivery agents. Third-party research on people, companies and industries; proposal creation; mandate tracking behind an always-active mandate-context gate; and discovery from meeting transcripts. Quality review is woven throughout rather than a separate skill. One installable unit.",
+      "category": "Productivity"
+    },
+    {
+      "name": "cow-facilitation",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cow-facilitation"
+      },
+      "version": "1.1.0",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "description": "Wolfgang Workshop and Kira Keynote, the facilitation agents, with their helpers Meret Meeting and Serena Series. Designs the occasions where a group does its work: workshops, retreats, seminars and trainings (with a learning-objective overlay), keynotes, meetings, and multi-occasion series. The discipline is concept and orchestration — the occasion, its flow, its materials — not delivering it on the day. One installable unit.",
+      "category": "Productivity"
+    },
+    {
+      "name": "cow-filing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cow-filing"
+      },
+      "version": "1.8.1",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
       "description": "Oskar Organiser (Oskar Ordner), the filing agent. Design a codex (a knowledge base) and file entries into it. Lay a codex out (classification lens, locator, breadth/depth) and emit a filing definition, or assess an existing codex and place a new entry by the convention in force. Includes serverless mode: files natively via Microsoft 365/Graph when the Conrica MCP connector is absent, an equal peer to the MCP path, not a fallback. Org-agnostic. One installable unit.",
+      "category": "Productivity"
+    },
+    {
+      "name": "cow-strategy",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cow-strategy"
+      },
+      "version": "1.8.0",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "description": "Vivian Vision and Stella Strategy, the strategy agents, with their helpers Alex BMD, Kerstin Strategility and Nadia Naming. Vision work for people who are stuck, strategy frameworks including the Strategy Pyramid, business-model design with the Business Model Canvas, the Value Proposition Canvas and Jobs-to-be-Done, agile strategy work with the Strategility flow, and naming for offers and segments. One installable unit.",
       "category": "Productivity"
     }
   ]

@@ -8,7 +8,7 @@ purpose: 'The enable/register method for serverless mode — creating a CoWork a
   and the never-clobber guard. Format authority: spec_cowork-area.'
 locale: en
 lifecycle: o1:new
-content_digest: sha256:3c69eb8ff46a1d8747dc794283bcfa3f2aca9b5449be6be853bf19508fb9ebe0
+content_digest: sha256:302d5451c056260d4ec65c472990cb4a0b08a129dcd472cebea11bb2a475709b
 ---
 
 # REFERENCE — filing / creating an area natively (enable / register)
@@ -37,7 +37,7 @@ After `discover` (detail: [ref_drive-discovery](ref_drive-discovery.md)):
 - **A matching area was found** (`cow_area.json` exists) → do **not** create one;
   continue with `resolve`/`sync` into the existing area.
 - **No area was found** and the user wants to set one up → **enable**: create
-  an area from scratch. This replaces what `filing` Create mode +
+  an area from scratch. This replaces what `oskar-organiser` Create mode +
   `cowork_register` + `cowork_area_set` would otherwise do.
 
 ## Never-clobber guard (first, always)
@@ -63,7 +63,7 @@ overwritten.** The guard keys on `cow_area.json`.
 
 The convention (what goes where) is **not guessed** — it is designed with the
 user, by **the same method as the Create mode**. This mode defines no
-convention of its own; it consumes the one `filing` designs. The axes in
+convention of its own; it consumes the one `oskar-organiser` designs. The axes in
 order (volume → structure → governance/technology/human → naming last):
 
 1. **Volume** first — actors + quantities set the thresholds (locator width,
@@ -195,7 +195,7 @@ Graph `PUT …/content` replaces the direct write.
   marker is **last**, or an aborted run risks an orphaned marker.
 - Computing any entry id or content hash — entries are keyed by their slug;
   entry ids and content fingerprints are retired everywhere, MCP path included.
-- Inventing a convention instead of designing it with the user by the `filing`
+- Inventing a convention instead of designing it with the user by the `oskar-organiser`
   method — targets/naming come from the design, never guessed.
 - Attempting `cowork_register` or any Conrica MCP call — the toolset is absent
   in serverless mode; that is exactly why the write is native.

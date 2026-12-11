@@ -7,7 +7,7 @@ purpose: The full serverless method — probe (MCP presence) → discover (areas
   to the MCP (server) path.
 locale: en
 lifecycle: o1:new
-content_digest: sha256:2e8f07e87a2ff8f81db8b4adb111002a2f842313ef6a498423332b5c30501a54
+content_digest: sha256:e8c88b9ab7c4ed38d82ea432d6f6f349940f4f304787dda16c1cae0551ac8bb1
 ---
 
 # REFERENCE — filing / the serverless method
@@ -97,7 +97,7 @@ For the entry:
 4. Multiple areas match → ask the user which. No concern match →
    **error**, ask the user. Never place at a guessed location.
 
-The convention semantics are `filing`'s own (BoK → BoP → dir; area, codex,
+The convention semantics are `oskar-organiser`'s own (BoK → BoP → dir; area, codex,
 contract) — this mode **consumes** its `ct_codex-definition`; it defines no
 convention of its own.
 

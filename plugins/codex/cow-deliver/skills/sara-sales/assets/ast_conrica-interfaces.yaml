@@ -1,0 +1,20 @@
+kind: interface_manifest
+name: cow-sara-sales
+owner: Thomas Haas <chat@conrica.com>
+consumes:
+- id: 2adf92cd-2d94-4837-8049-3a4b422ad313
+  name: ct_transcript-profile-hypotheses
+  ref: assets/contracts/ct_transcript-profile-hypotheses.md
+- id: 3f043e92-dfb1-40d5-8095-e21cd32c0ba6
+  name: filing-fakten-skeleton
+  ref: assets/contracts/filing-fakten-skeleton.md
+produces:
+- id: c2889cb6-e444-4966-b323-0d8e18929b89
+  name: ct_research-person
+  ref: assets/contracts/ct_research-person.md
+- id: 75050a01-5442-41d4-9aa3-9e84acdb1abe
+  name: ct_research-company
+  ref: assets/contracts/ct_research-company.md
+- id: ac7de3f1-bf68-4b66-a20e-8f280d76007a
+  name: ct_research-industry
+  ref: assets/contracts/ct_research-industry.md

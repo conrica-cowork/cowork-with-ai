@@ -1,0 +1,25 @@
+{
+  "name": "cow-brand",
+  "version": "1.8.0",
+  "description": "Bruno Branding, Maria Marketing, Edith Editorial and Viktor Voice, the brand and content agents, with their helpers Polly Positioning and Perla Personality. Positioning and personality profile; brand-voice definition and audit; editorial planning and single-text production; and the anti-AI filter as the final output-quality pass. Together they carry a brand from positioning through planning to finished, on-voice text. One installable unit.\n",
+  "author": {
+    "name": "GoBeyond Consulting AG"
+  },
+  "homepage": "https://gobeyond.co",
+  "license": "CC-BY-4.0 OR AGPL-3.0-or-later",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Conrica CoWork Brand",
+    "shortDescription": "Bruno Branding, Maria Marketing, Edith Editorial and Viktor Voice, the brand and content agents, with their helpers Poll",
+    "longDescription": "Bruno Branding, Maria Marketing, Edith Editorial and Viktor Voice, the brand and content agents, with their helpers Polly Positioning and Perla Personality. Positioning and personality profile; brand-voice definition and audit; editorial planning and single-text production; and the anti-AI filter as the final output-quality pass. Together they carry a brand from positioning through planning to finished, on-voice text. One installable unit.\n",
+    "developerName": "GoBeyond Consulting AG",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "brandColor": "#2F6B1B"
+  }
+}

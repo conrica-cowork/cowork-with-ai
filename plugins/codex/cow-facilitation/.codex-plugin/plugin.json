@@ -1,0 +1,25 @@
+{
+  "name": "cow-facilitation",
+  "version": "1.1.0",
+  "description": "Wolfgang Workshop and Kira Keynote, the facilitation agents, with their helpers Meret Meeting and Serena Series. Designs the occasions where a group does its work: workshops, retreats, seminars and trainings (with a learning-objective overlay), keynotes, meetings, and multi-occasion series. The discipline is concept and orchestration — the occasion, its flow, its materials — not delivering it on the day. One installable unit.\n",
+  "author": {
+    "name": "GoBeyond Consulting AG"
+  },
+  "homepage": "https://gobeyond.co",
+  "license": "CC-BY-4.0 OR AGPL-3.0-or-later",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Conrica CoWork Facilitation",
+    "shortDescription": "Wolfgang Workshop and Kira Keynote, the facilitation agents, with their helpers Meret Meeting and Serena Series. Designs",
+    "longDescription": "Wolfgang Workshop and Kira Keynote, the facilitation agents, with their helpers Meret Meeting and Serena Series. Designs the occasions where a group does its work: workshops, retreats, seminars and trainings (with a learning-objective overlay), keynotes, meetings, and multi-occasion series. The discipline is concept and orchestration — the occasion, its flow, its materials — not delivering it on the day. One installable unit.\n",
+    "developerName": "GoBeyond Consulting AG",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "brandColor": "#2F6B1B"
+  }
+}

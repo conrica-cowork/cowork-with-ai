@@ -1,0 +1,23 @@
+kind: interface_manifest
+name: cow-tristan-transcript
+owner: Thomas Haas <chat@conrica.com>
+consumes:
+- id: 3f043e92-dfb1-40d5-8095-e21cd32c0ba6
+  name: filing-fakten-skeleton
+  ref: assets/contracts/filing-fakten-skeleton.md
+produces:
+- id: d15f80fc-80b7-4488-9c81-ee8f15aa16d7
+  name: ct_transcript-distillation
+  ref: assets/contracts/ct_transcript-distillation.md
+- id: 52526626-df95-491a-923d-412ccce2f85c
+  name: ct_transcript-sentiment
+  ref: assets/contracts/ct_transcript-sentiment.md
+- id: 2adf92cd-2d94-4837-8049-3a4b422ad313
+  name: ct_transcript-profile-hypotheses
+  ref: assets/contracts/ct_transcript-profile-hypotheses.md
+- id: 88f2db29-a79f-4ff9-b250-9981f065e19e
+  name: ct_transcript-fakten-proposal
+  ref: assets/contracts/ct_transcript-fakten-proposal.md
+- id: 454e0e1e-4d35-4deb-9227-a81b174d722d
+  name: ct_transcript-tasks-proposal
+  ref: assets/contracts/ct_transcript-tasks-proposal.md

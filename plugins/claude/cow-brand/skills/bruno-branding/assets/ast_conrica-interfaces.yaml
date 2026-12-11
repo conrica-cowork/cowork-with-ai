@@ -1,0 +1,17 @@
+kind: interface_manifest
+name: cow-bruno-branding
+owner: Thomas Haas <chat@conrica.com>
+consumes:
+- id: fbe9a620-8938-47f8-9105-6a1b224923f0
+  name: ct_positioning
+  ref: assets/contracts/ct_positioning.md
+- id: b012959e-e775-4b9c-8c03-49ff0b96fa99
+  name: ct_profil
+  ref: assets/contracts/ct_profil.md
+- id: f194f3aa-e5a9-49f9-86d7-d361126cea4c
+  name: ct_persona
+  ref: assets/contracts/ct_persona.md
+produces:
+- id: d0064bd8-1dac-4dd7-bb13-4aa3c02833e6
+  name: ct_brand-voice
+  ref: assets/contracts/ct_brand-voice.md
