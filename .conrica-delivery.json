@@ -1,11 +1,11 @@
 {
   "distributions": {
     "cowork-with-ai": {
-      "composition_digest": "sha256:2ebff3eccedbb019d44317e0dd552a144d8010f40c43ef193eb3678379b58ba8",
+      "composition_digest": "sha256:7d55285e82516088f1b940e0528b4c58edc8233707a0a8d4b3cdde5ea794c44f",
       "reference_id": "CebsRSjWja1bJDpLUqeVC1",
-      "sealed_commit": "c5bcde68769190136e6c48dd06beb048872e364d",
-      "source_commit": "c5bcde68769190136e6c48dd06beb048872e364d",
-      "version": "0.2.0"
+      "sealed_commit": "641c1de2039cc95a1ff0eb77a13c9474c08f34ca",
+      "source_commit": "641c1de2039cc95a1ff0eb77a13c9474c08f34ca",
+      "version": "0.3.0"
     }
   },
   "marketplace": "cowork-with-ai",
